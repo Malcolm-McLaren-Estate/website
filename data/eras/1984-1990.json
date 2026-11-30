@@ -1,0 +1,41 @@
+{
+  "slug": "1984-1990",
+  "years": "1985–1990",
+  "title": "Hollywood",
+  "intro": "Malcolm reinvents himself once more, this time in America. He spends two years as a development executive at Steven Spielberg’s Amblin and at Columbia Pictures, learning Hollywood from the inside. He keeps making music that arrives early: Waltz Darling in 1989 brings voguing to pop a year before anyone else, recorded with James Brown, Jeff Beck and Bootsy Collins. He writes the British Airways theme still heard in airports and scores more than a hundred television commercials. Wherever he lands, he treats the mainstream as one more place to smuggle in his ideas.",
+  "events": [],
+  "media": [
+    {
+      "id": "madam-butterfly",
+      "type": "audio",
+      "spotify": "https://open.spotify.com/track/75SqjGbzUnlQzytV5UzKER",
+      "apple": "724150097",
+      "alt": "Madam Butterfly (Un Bel Di Vedremo), Malcolm McLaren",
+      "description": "Madam Butterfly (Un Bel Di Vedremo), from the album Fans.",
+      "credit": "",
+      "category": "audio"
+    },
+    {
+      "id": "deep-in-vogue",
+      "type": "audio",
+      "spotify": "https://open.spotify.com/track/5cuAVhV0nGjImPZXBy9Tvt",
+      "apple": "255879210",
+      "alt": "Deep in Vogue, Malcolm McLaren",
+      "description": "Deep in Vogue, from the album Waltz Darling.",
+      "credit": "",
+      "category": "audio"
+    },
+    {
+      "id": "waltz-darling",
+      "type": "audio",
+      "spotify": "https://open.spotify.com/track/6aFashqJgI4KEGK8x2qlTM",
+      "apple": "255875466",
+      "alt": "Waltz Darling, Malcolm McLaren",
+      "description": "Waltz Darling, from the album Waltz Darling.",
+      "credit": "",
+      "category": "audio"
+    }
+  ],
+  "keyImages": [],
+  "links": {}
+}

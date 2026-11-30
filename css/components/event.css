@@ -1,0 +1,30 @@
+.event-list {
+  display: grid;
+  grid-template-columns: minmax(0, 40fr) minmax(0, 5fr) minmax(0, 55fr);
+  grid-column: image-start / text-end;
+  gap: 12px 0;
+}
+
+.event {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 40fr) minmax(0, 5fr) minmax(0, 55fr);
+  align-items: start;
+}
+
+.event[hidden] {
+  display: none;
+}
+
+.event__image {
+  display: block;
+  grid-column: 1;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.event__body {
+  grid-column: 3;
+}

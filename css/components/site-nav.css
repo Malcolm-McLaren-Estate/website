@@ -1,0 +1,18 @@
+.site-nav {
+  grid-column: 2;
+  grid-row: 1;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-text);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.15;
+}
+
+.site-nav__list {
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  letter-spacing: 0.02em
+}
+

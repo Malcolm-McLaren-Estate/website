@@ -1,0 +1,129 @@
+.timeline {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  row-gap: 12px;
+  padding: 44px 12px;
+}
+
+.timeline__list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(4, auto);
+  column-gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline__item,
+.timeline__link {
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+}
+
+.timeline__image {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.timeline__period {
+  font-weight: var(--font-weight-bold);
+  margin: 0;
+  padding-top: 6px;
+  font-size: var(--font-size-text);
+  line-height: var(--line-height-text);
+}
+
+.timeline__title {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-nav);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.17;
+  text-wrap: balance;
+  padding-right: 8%;
+}
+
+.timeline__text {
+  margin: 0;
+  padding: 6px 8% 0 0;
+  font-size: var(--font-size-text);
+  line-height: var(--line-height-text);
+}
+
+.timeline--all .timeline__list {
+  grid-template-columns: none;
+  grid-auto-columns: calc((100% - 4 * 2px) / 5);
+  grid-auto-flow: column;
+}
+
+.timeline--all .filter-list--eras .filter-list__link {
+  grid-template-rows: auto 1fr;
+  grid-template-columns: 40% 5% minmax(0, 1fr) auto;
+  gap: 12px 0;
+}
+
+.timeline--all .filter-list > li {
+  scroll-margin-top: calc(var(--size-header) + var(--space-page-top));
+}
+
+.timeline--all .filter-list__picture {
+  grid-row: span 2;
+}
+
+.timeline--all .filter-list__text {
+  display: contents;
+}
+
+.timeline--all .filter-list__title {
+  grid-row: 1;
+  grid-column: 3;
+}
+
+.timeline--all .filter-list__years {
+  grid-row: 1;
+  grid-column: 4;
+  padding-left: 24px;
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-nav);
+  line-height: 30px;
+}
+
+.timeline--all .filter-list__info {
+  grid-row: 2;
+  grid-column: 3 / -1;
+}
+
+.timeline.screen .filter-list--eras {
+  --size: calc((var(--window) - 7 * 12px) / 8);
+}
+
+.timeline.screen .filter-list--eras .filter-list__link {
+  grid-template-columns: var(--size) minmax(0, 1fr) 55%;
+}
+
+.timeline.screen .filter-list__picture {
+  aspect-ratio: 1;
+}
+
+.timeline.screen .filter-list__years {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-nav);
+  line-height: 30px;
+}
+
+.timeline--all {
+  padding: var(--space-page-top) 0 36px;
+}
+
+.timeline__image--empty {
+  background-color: var(--color-placeholder);
+}
+
+.timeline--all .scroll-row__next {
+  top: calc(12.4cqw - 17px);
+}

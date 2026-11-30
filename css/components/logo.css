@@ -1,0 +1,52 @@
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo__letter,
+.logo__fold-image {
+  flex-shrink: 0;
+  width: auto;
+  max-width: none;
+  height: 18px;
+}
+
+.logo__fold {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.logo__fold-inner {
+  display: flex;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.logo__full {
+  display: block;
+  flex-shrink: 0;
+  width: auto;
+  max-width: none;
+  height: 18px;
+}
+
+@media (width >= 768px) {
+  .logo__letter,
+  .logo__fold {
+    display: none;
+  }
+}
+
+@media (width >= 768px) and (width <= 1180px) {
+  .logo__full {
+    display: none;
+  }
+
+  .logo__letter {
+    display: block;
+  }
+
+  .logo__letter--second {
+    transform: translateX(calc(18px * -12.33 / 29.35));
+  }
+}

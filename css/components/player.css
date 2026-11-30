@@ -1,0 +1,112 @@
+.player {
+  display: grid;
+  grid-template-columns: calc(var(--size-control) * 2) minmax(0, 1fr) calc(var(--size-control) * 2);
+  align-items: center;
+  gap: 12px;
+  height: var(--size-control);
+}
+
+.player__toggle {
+  display: grid;
+  place-items: center;
+  justify-self: start;
+  width: var(--size-control);
+  height: var(--size-control);
+  padding: 0;
+  background-color: var(--color-text);
+  border: 0;
+  cursor: pointer;
+}
+
+.player__toggle::before {
+  width: 10px;
+  height: 12px;
+  background-color: var(--color-background);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  content: "";
+}
+
+.player--playing .player__toggle::before {
+  clip-path: polygon(0 0, 35% 0, 35% 100%, 0 100%, 0 0, 65% 0, 100% 0, 100% 100%, 65% 100%, 65% 0);
+}
+
+.player__toggle:focus-visible {
+  outline: none;
+  background-color: var(--color-highlight);
+}
+
+.player__toggle:focus-visible::before {
+  background-color: var(--color-text);
+}
+
+.player__track {
+  position: relative;
+  height: var(--size-control);
+}
+
+.player__rail,
+.player__fill,
+.player__knob {
+  position: absolute;
+  top: 50%;
+  background-color: var(--color-text);
+  transform: translateY(-50%);
+}
+
+.player__rail {
+  right: 0;
+  left: 0;
+  height: 3px;
+}
+
+.player__fill {
+  left: 0;
+  width: calc(100% * var(--player-progress, 0));
+  height: 3px;
+  background-color: var(--color-accent);
+}
+
+.player__knob {
+  left: calc(6px + (100% - 12px) * var(--player-progress, 0));
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.player--playing .player__knob {
+  background-color: var(--color-accent);
+}
+
+.player__track:has(.player__seek:focus-visible) .player__knob {
+  background-color: var(--color-highlight);
+}
+
+.player__seek {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.player__time {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-text);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--size-control);
+  white-space: nowrap;
+}
+
+@media (hover: hover) {
+  .player__toggle:hover {
+    background-color: var(--color-highlight);
+  }
+
+  .player__toggle:hover::before {
+    background-color: var(--color-text);
+  }
+}

@@ -1,0 +1,243 @@
+@font-face {
+  font-family: "Courier Lab";
+  font-style: normal;
+  font-weight: 100 900;
+  src: local("Courier New Bold"), local("CourierNewPS-BoldMT");
+  ascent-override: 91.5%;
+  descent-override: 21.5%;
+}
+
+@font-face {
+  font-family: "Courier Lab";
+  font-style: italic;
+  font-weight: 100 900;
+  src: local("Courier New Bold Italic"), local("CourierNewPS-BoldItalicMT");
+  ascent-override: 91.5%;
+  descent-override: 21.5%;
+}
+
+.ransom {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-background);
+  letter-spacing: normal;
+  white-space: nowrap;
+  visibility: hidden;
+  pointer-events: none;
+  -webkit-text-fill-color: currentcolor;
+}
+
+.ransom__letter {
+  font-family: var(--font-family-joe);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.3;
+  white-space: pre;
+}
+
+.ransom__letter--box {
+  padding: 0 2px;
+  color: var(--color-accent);
+  background-color: var(--color-background);
+}
+
+.ransom__letter--tilt-1 {
+  transform: translate(0, 1px) rotate(-5deg);
+}
+
+.ransom__letter--tilt-2 {
+  transform: translate(1px, -2px) rotate(3deg);
+}
+
+.ransom__letter--tilt-3 {
+  transform: translate(0, -1px) rotate(-2deg);
+}
+
+.ransom__letter--tilt-4 {
+  transform: translate(-1px, 1px) rotate(6deg);
+}
+
+.ransom__letter--tilt-5 {
+  transform: translate(0, 2px) rotate(1deg);
+}
+
+:root[data-type="8"] .ransom {
+  color: inherit;
+}
+
+:root[data-type="8"] .ransom__letter--box {
+  padding: 0;
+  color: inherit;
+  background-color: transparent;
+}
+
+:root[data-type="8"] :is(.detail__count, .stack-pager) {
+  font-weight: var(--font-weight-regular);
+}
+
+:root[data-type="8"] .stack-pager__number::before {
+  font-weight: var(--font-weight-regular);
+}
+
+:root[data-type="8"] .site-header :is([aria-current], [data-label]:focus-visible, .site-header__search:focus-visible .site-header__search-text),
+:root[data-type="8"]:has(.search:not([hidden])) :is(.site-header__search-text, .site-nav__search) {
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+:root[data-type="8"] .site-header :is(.site-nav__list, .site-header__sections) {
+  gap: 0;
+}
+
+:root[data-type="8"] .site-header :is(.site-nav__link, .site-header__sections a, .site-header__search-text) {
+  padding: 0 18px;
+}
+
+:root[data-type="8"] .site-header :is(.site-nav__link, .site-header__sections a, .site-header__search-text)::after {
+  position: absolute;
+  inset: calc(-1 * var(--gutter)) 0;
+  z-index: -1;
+  height: auto;
+  visibility: visible;
+  content: "";
+}
+
+:root[data-type="8"] .site-header [aria-current],
+:root[data-type="8"]:has(.search:not([hidden])) :is(.site-header__search-text, .site-nav__search) {
+  color: var(--color-background);
+}
+
+:root[data-type="8"] .site-header [aria-current]::after,
+:root[data-type="8"]:has(.search:not([hidden])) :is(.site-header__search-text, .site-nav__search)::after {
+  background-color: var(--color-text);
+}
+
+:root[data-type="8"] .site-header [data-label]:not([aria-current]):focus-visible {
+  color: var(--color-text);
+}
+
+:root[data-type="8"] .site-header [data-label]:not([aria-current]):focus-visible::after {
+  background-color: var(--color-highlight);
+}
+
+@media (hover: hover) {
+  :root[data-type="8"] .site-header :is([data-label]:hover, .site-header__search:hover .site-header__search-text) {
+    font-family: inherit;
+    letter-spacing: inherit;
+  }
+
+  :root[data-type="8"] .site-header [data-label]:not([aria-current]):hover {
+    color: var(--color-text);
+  }
+
+  :root[data-type="8"] .site-header [data-label]:not([aria-current]):hover::after {
+    background-color: var(--color-highlight);
+  }
+}
+
+:root[data-type="8"]:has(.search:not([hidden])) .site-header [aria-current]:not(:hover, :focus-visible, .site-header__search-text, .site-nav__search),
+:root[data-type="8"] .site-header .site-nav__list--primary .site-nav__link[aria-current]:not(:hover, :focus-visible) {
+  color: inherit;
+}
+
+:root[data-type="8"]:has(.search:not([hidden])) .site-header [aria-current]:not(:hover, :focus-visible, .site-header__search-text, .site-nav__search)::after,
+:root[data-type="8"] .site-header .site-nav__list--primary .site-nav__link[aria-current]:not(:hover, :focus-visible)::after {
+  background-color: transparent;
+}
+
+@media (hover: hover) {
+  :root[data-type="8"] .site-header .site-nav__list--primary .site-nav__link[aria-current]:hover {
+    color: var(--color-text);
+  }
+
+  :root[data-type="8"] .site-header .site-nav__list--primary .site-nav__link[aria-current]:hover::after {
+    background-color: var(--color-highlight);
+  }
+}
+
+:root[data-type="8"]:has(.search:not([hidden])) :is(.site-header__search-text, .site-nav__search) {
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+:root[data-type="8"]:has(.search:not([hidden])) :is(.site-header__search-text, .site-nav__search):has(> .ransom) {
+  -webkit-text-fill-color: transparent;
+}
+
+:root[data-type="8"]:has(.search:not([hidden])) :is(.site-header__search-text, .site-nav__search) > .ransom {
+  visibility: visible;
+}
+
+:root[data-type="8"] .site-header :is([aria-current], [data-label]:focus-visible, .site-header__search:focus-visible .site-header__search-text) {
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+:root[data-type="8"] .site-header :is([aria-current], [data-label]:focus-visible, .site-header__search:focus-visible .site-header__search-text):has(> .ransom) {
+  -webkit-text-fill-color: transparent;
+}
+
+:root[data-type="8"] .site-header :is([aria-current], [data-label]:focus-visible, .site-header__search:focus-visible .site-header__search-text) > .ransom {
+  visibility: visible;
+}
+
+@media (hover: hover) {
+  :root[data-type="8"] .site-header :is([data-label]:hover, .site-header__search:hover .site-header__search-text) {
+    font-family: inherit;
+    letter-spacing: inherit;
+  }
+
+  :root[data-type="8"] .site-header :is([data-label]:hover, .site-header__search:hover .site-header__search-text):has(> .ransom) {
+    -webkit-text-fill-color: transparent;
+  }
+
+  :root[data-type="8"] .site-header :is([data-label]:hover, .site-header__search:hover .site-header__search-text) > .ransom {
+    visibility: visible;
+  }
+}
+
+:root[data-type="8"] .site-header .site-nav__list--primary .site-nav__link[aria-current]:not(:hover, :focus-visible):has(> .ransom) {
+  color: inherit;
+  -webkit-text-fill-color: currentcolor;
+}
+
+:root[data-type="8"] .site-nav__list--primary .site-nav__link[aria-current]:not(:hover, :focus-visible) > .ransom {
+  visibility: hidden;
+}
+
+:root[data-type="8"]:has(.search:not([hidden])) .site-header [aria-current]:not(:hover, :focus-visible):has(> .ransom) {
+  color: inherit;
+  -webkit-text-fill-color: currentcolor;
+}
+
+:root[data-type="8"]:has(.search:not([hidden])) .site-header [aria-current]:not(:hover, :focus-visible) > .ransom {
+  visibility: hidden;
+}
+
+:root[data-type="8"] .hero__captions:not([hidden]) {
+  font-family: var(--font-family-courier);
+  color: var(--color-highlight);
+  background-color: transparent;
+  border-top: 0;
+  -webkit-text-stroke: 2px var(--color-text);
+  paint-order: stroke fill;
+  animation: none;
+}
+
+:root[data-type="8"] .switcher__link[aria-current] {
+  font-family: inherit;
+}
+
+:root[data-type="8"] .switcher__link:not([aria-current]):focus-visible {
+  color: var(--color-text);
+  background-color: var(--color-highlight);
+}
+
+@media (hover: hover) {
+  :root[data-type="8"] .switcher__link:not([aria-current]):hover {
+    color: var(--color-text);
+    background-color: var(--color-highlight);
+  }
+}

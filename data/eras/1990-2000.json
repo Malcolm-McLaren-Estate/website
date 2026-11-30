@@ -1,0 +1,33 @@
+{
+  "slug": "1990-2000",
+  "years": "1991–1997",
+  "title": "Return to Europe",
+  "intro": "In the nineties Malcolm turns to film, media and argument. He writes and directs The Ghosts of Oxford Street for Channel 4 and produces records for Sinéad O’Connor and Tom Jones. His album [Paris](paris), made with Catherine Deneuve and Françoise Hardy, trades provocation for late-night romance. He begins showing his work in galleries and writes essays for the New Yorker and the New Statesman, thinking in public about style, authenticity and the city. He even stands as a candidate for Mayor of London, campaigning on ideas no manifesto would dare, the impresario now loose in politics.",
+  "events": [],
+  "media": [
+    {
+      "id": "paris-paris",
+      "src": "paris-paris.m4a",
+      "poster": "paris-paris.png",
+      "type": "audio",
+      "spotify": "https://open.spotify.com/track/1vKXI9KGvMwoH5zUkpvT4A",
+      "apple": "1746124140",
+      "alt": "Paris Paris, Malcolm McLaren and Catherine Deneuve",
+      "description": "Paris Paris, a song by Malcolm McLaren and Catherine Deneuve from the album Paris.",
+      "credit": "",
+      "category": "audio",
+      "project": "paris"
+    }
+  ],
+  "keyImages": [
+    {
+      "media": "paris-paris",
+      "at": ""
+    }
+  ],
+  "links": {
+    "paris": [
+      "paris-paris"
+    ]
+  }
+}

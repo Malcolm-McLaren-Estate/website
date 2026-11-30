@@ -1,0 +1,114 @@
+{
+  "slug": "1975-1980",
+  "years": "1975–1979",
+  "title": "Punk",
+  "intro": "Out of the shop comes the Sex Pistols, the band Malcolm names, styles and manages into the most notorious group in Britain. He renames the shop [Seditionaries](seditionaries) and, with Jamie Reid’s ransom-note graphics and situationist slogans, builds punk into a full language of clothes, sound and scandal. “God Save the Queen” makes them public enemies in Jubilee year. He treats outrage as the product and the press as the medium, a strategy he later calls cash from chaos. When the band falls apart he turns the wreckage into a film, The Great Rock ’n’ Roll Swindle, writing his own myth even as it collapses.",
+  "events": [],
+  "media": [
+    {
+      "id": "notebook-100-club",
+      "src": "notebook-100-club.jpg",
+      "alt": "Notebook page with sketches for a Sex Pistols poster at the 100 Club",
+      "description": "A notebook page with sketches for a Sex Pistols poster at the 100 Club, 100 Oxford Street.",
+      "credit": "",
+      "type": "document",
+      "category": "documents"
+    },
+    {
+      "id": "notebook-band-names",
+      "src": "notebook-band-names.jpg",
+      "alt": "Notebook page with a list of band names",
+      "description": "A notebook page of band names, crossed out and tried again: Le Bomb, Beyond Le Bomb, The Damned.",
+      "credit": "",
+      "type": "document",
+      "category": "documents"
+    },
+    {
+      "id": "notebook-seditionaries-label",
+      "src": "notebook-seditionaries-label.jpg",
+      "alt": "Notebook page about a new label for Seditionaries",
+      "description": "“I have even designed a new label for the clothes. It’s Malcolm McLaren, Vivienne Westwood, Seditionaries, Personal Collection. Perhaps that’s a little clue.”",
+      "credit": "",
+      "type": "document",
+      "category": "documents"
+    },
+    {
+      "id": "notebook-press-and-venues",
+      "src": "notebook-press-and-venues.jpg",
+      "alt": "Notebook page listing press and venues for the Sex Pistols",
+      "description": "A notebook page listing music press and college venues for the Sex Pistols, with “Banned from the Marquee” and “Banned from the Speakeasy”.",
+      "credit": "",
+      "type": "document",
+      "category": "documents"
+    },
+    {
+      "id": "seditionaries-frontage",
+      "src": "seditionaries-frontage.jpg",
+      "alt": "The front of Seditionaries, 430 King’s Road",
+      "credit": "Toru Kogure",
+      "category": "images"
+    },
+    {
+      "id": "seditionaries-frontage-night",
+      "src": "seditionaries-frontage-night.jpg",
+      "alt": "The front of Seditionaries at night",
+      "credit": "Toru Kogure",
+      "category": "images"
+    },
+    {
+      "id": "seditionaries-interior-ceiling",
+      "src": "seditionaries-interior-ceiling.jpg",
+      "alt": "Inside Seditionaries, the ceiling and back wall",
+      "credit": "Toru Kogure",
+      "category": "images"
+    },
+    {
+      "id": "seditionaries-interior-wall-seat",
+      "src": "seditionaries-interior-wall-seat.jpg",
+      "alt": "Inside Seditionaries, a wall and seat",
+      "credit": "Toru Kogure",
+      "category": "images"
+    },
+    {
+      "id": "seditionaries-interior-t-shirts",
+      "src": "seditionaries-interior-t-shirts.jpg",
+      "alt": "T-shirts inside Seditionaries",
+      "credit": "Toru Kogure",
+      "category": "images"
+    },
+    {
+      "id": "seditionaries-interior-shoes-tv",
+      "src": "seditionaries-interior-shoes-tv.jpg",
+      "alt": "Shoes and a TV inside Seditionaries",
+      "credit": "Toru Kogure",
+      "category": "images"
+    },
+    {
+      "id": "seditionaries-debbie-juvenile",
+      "src": "seditionaries-debbie-juvenile.jpg",
+      "alt": "Debbie Juvenile at the till in Seditionaries",
+      "credit": "Toru Kogure",
+      "category": "images"
+    },
+    {
+      "id": "seditionaries-plaque",
+      "src": "seditionaries-plaque.jpg",
+      "alt": "The Seditionaries plaque",
+      "credit": "Ben Kelly",
+      "category": "images"
+    }
+  ],
+  "keyImages": [
+    {
+      "media": "notebook-100-club",
+      "at": ""
+    }
+  ],
+  "links": {
+    "seditionaries": [
+      "seditionaries-frontage",
+      "seditionaries-frontage-night",
+      "seditionaries-interior-ceiling"
+    ]
+  }
+}

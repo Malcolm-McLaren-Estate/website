@@ -1,0 +1,19 @@
+.footer-nav__list {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-nav__link:focus-visible {
+  color: var(--color-accent);
+  outline: none;
+}
+
+@media (hover: hover) {
+  .footer-nav__link:hover {
+    color: var(--color-accent);
+  }
+}

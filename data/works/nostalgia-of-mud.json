@@ -1,0 +1,61 @@
+{
+  "slug": "nostalgia-of-mud",
+  "title": "Nostalgia of Mud",
+  "years": "1982–1983",
+  "era": "1980-1984",
+  "field": "fashion",
+  "fieldLabel": "Fashion",
+  "media": [
+    {
+      "id": "nostalgia-of-mud-exterior",
+      "src": "nostalgia-of-mud-exterior.jpg",
+      "alt": "Nostalgia of Mud shop front, St. Christopher’s Place",
+      "description": "The Nostalgia of Mud shop front on St. Christopher’s Place, London, photographed by Robyn Beeche in 1982.",
+      "credit": "Robyn Beeche, 1982",
+      "category": "images"
+    },
+    {
+      "id": "nostalgia-of-mud-interior-staff",
+      "src": "nostalgia-of-mud-interior-staff.jpg",
+      "alt": "Inside Nostalgia of Mud with shop staff",
+      "credit": "Robyn Beeche, 1982",
+      "category": "images"
+    },
+    {
+      "id": "nostalgia-of-mud-light-fittings-wall",
+      "src": "nostalgia-of-mud-light-fittings-wall.jpg",
+      "alt": "Light fittings on a blue wall at Nostalgia of Mud",
+      "credit": "Robyn Beeche, 1982",
+      "category": "images"
+    },
+    {
+      "id": "nostalgia-of-mud-light-fittings-rack",
+      "src": "nostalgia-of-mud-light-fittings-rack.jpg",
+      "alt": "Light fittings and clothes rack at Nostalgia of Mud",
+      "credit": "Robyn Beeche, 1982",
+      "category": "images"
+    },
+    {
+      "id": "nostalgia-of-mud-punkature",
+      "src": "nostalgia-of-mud-punkature.jpg",
+      "alt": "Punkature collection at Nostalgia of Mud",
+      "description": "The Punkature collection on display at Nostalgia of Mud.",
+      "credit": "Robyn Beeche, 1982",
+      "category": "images"
+    },
+    {
+      "id": "nostalgia-of-mud-performance",
+      "src": "nostalgia-of-mud-performance.jpg",
+      "alt": "Performers inside Nostalgia of Mud",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "nostalgia-of-mud-wall",
+      "src": "nostalgia-of-mud-wall.jpg",
+      "alt": "The wall of Nostalgia of Mud",
+      "description": "",
+      "category": "images"
+    }
+  ]
+}

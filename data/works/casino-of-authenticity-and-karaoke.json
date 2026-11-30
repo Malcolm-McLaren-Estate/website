@@ -1,0 +1,66 @@
+{
+  "slug": "casino-of-authenticity-and-karaoke",
+  "title": "Casino of Authenticity & Karaoke",
+  "years": "1999–2000",
+  "era": "1998-2006",
+  "field": "art",
+  "fieldLabel": "Art",
+  "media": [
+    {
+      "id": "casino-room-with-machines",
+      "src": "casino-room-with-machines.jpg",
+      "alt": "The room with the four fruit machines",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "casino-machines-1",
+      "src": "casino-machines-1.jpg",
+      "alt": "Fruit machine fronts designed for the Casino",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "casino-machines-2",
+      "src": "casino-machines-2.jpg",
+      "alt": "Fruit machine fronts designed for the Casino",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "casino-installation-101",
+      "src": "casino-installation-101.jpg",
+      "alt": "The Casino of Authenticity & Karaoke installation",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "casino-installation-103",
+      "src": "casino-installation-103.jpg",
+      "alt": "The Casino of Authenticity & Karaoke installation",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "casino-installation-104",
+      "src": "casino-installation-104.jpg",
+      "alt": "The Casino of Authenticity & Karaoke installation",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "casino-installation-105",
+      "src": "casino-installation-105.jpg",
+      "alt": "The Casino of Authenticity & Karaoke installation",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "casino-installation-106",
+      "src": "casino-installation-106.jpg",
+      "alt": "The Casino of Authenticity & Karaoke installation",
+      "description": "",
+      "category": "images"
+    }
+  ]
+}

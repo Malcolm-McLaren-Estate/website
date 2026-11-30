@@ -1,0 +1,45 @@
+.hover-area {
+  position: relative;
+  isolation: isolate;
+}
+
+.hover-area::before {
+  position: absolute;
+  inset: -6px;
+  z-index: -1;
+  background-color: var(--color-highlight);
+  opacity: 0;
+  content: "";
+}
+
+.hover-area:focus-visible {
+  outline: none;
+}
+
+.hover-area:focus-visible::before {
+  opacity: 1;
+}
+
+.hover-area:focus-visible img {
+  outline: 1px solid var(--color-background);
+}
+
+@media (hover: hover) {
+  .hover-area:hover {
+    -webkit-text-stroke: 0;
+  }
+
+  .hover-area:hover::before {
+    opacity: 1;
+  }
+
+  .hover-area:hover img {
+    outline: 1px solid var(--color-background);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hover-area::before {
+    transition: opacity 0.4s ease;
+  }
+}

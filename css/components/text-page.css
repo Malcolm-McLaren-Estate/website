@@ -1,0 +1,70 @@
+.text-page {
+  min-height: calc(100svh - var(--size-header));
+}
+
+:root:has(main.text-page--yellow),
+:root:has(main.text-page--yellow) body {
+  background-color: var(--color-highlight);
+}
+
+.text-page__content {
+  row-gap: 40px;
+  align-content: start;
+  padding: var(--space-page-top) 0 44.7px;
+}
+
+.text-page__section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.text-page__title {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-nav);
+  font-weight: var(--font-weight-regular);
+  text-align: left;
+}
+
+.text-page__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.text-page__text {
+  margin: 0;
+  font-size: var(--font-size-text);
+  line-height: var(--line-height-text);
+  text-align: left;
+}
+
+.text-page__text a {
+  font-weight: var(--font-weight-bold);
+}
+
+.text-page__text a:focus-visible {
+  color: var(--color-accent);
+  outline: none;
+}
+
+@media (hover: hover) {
+  .text-page__text a:hover {
+    color: var(--color-accent);
+  }
+}
+
+.text-page--large .text-page__text {
+  font-size: var(--font-size-number);
+  line-height: 36px;
+  text-indent: 2em;
+}
+
+.text-page--large .text-page__text--flush {
+  text-indent: 0;
+}
+
+.text-page--yellow {
+  background-color: var(--color-highlight);
+}

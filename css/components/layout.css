@@ -1,0 +1,16 @@
+.layout {
+  display: grid;
+  grid-template-columns: [full-start] var(--layout-side) [content-start] minmax(0, 1fr) [content-end] var(--layout-side) [full-end];
+}
+
+.layout > * {
+  grid-column: content;
+}
+
+.layout--full {
+  --layout-side: var(--gutter);
+}
+
+.layout--inset {
+  --layout-side: var(--inset);
+}

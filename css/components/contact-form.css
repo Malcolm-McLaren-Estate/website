@@ -1,0 +1,66 @@
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-form__field {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form__input {
+  height: calc(var(--font-size-number) * 1.15 + 7px);
+  padding: 0 0 6px;
+  font: inherit;
+  font-size: var(--font-size-number);
+  line-height: 1.15;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--color-text);
+  border-radius: 0;
+  outline: none;
+  appearance: none;
+}
+
+.contact-form__input::placeholder {
+  color: var(--color-text);
+  opacity: 1;
+}
+
+.contact-form__input--message {
+  overflow: hidden;
+  resize: none;
+}
+
+.contact-form__input:user-invalid {
+  border-bottom-color: var(--color-accent);
+}
+
+.contact-form__send {
+  align-self: start;
+  padding: 0;
+  font: inherit;
+  font-size: var(--font-size-text);
+  font-weight: var(--font-weight-bold);
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.contact-form__send:focus-visible {
+  color: var(--color-accent);
+  outline: none;
+}
+
+@media (hover: hover) {
+  .contact-form__send:hover {
+    color: var(--color-accent);
+  }
+}
+
+.contact-form__status {
+  margin: 0;
+}

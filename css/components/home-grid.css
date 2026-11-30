@@ -1,0 +1,11 @@
+.home-grid {
+  display: grid;
+  grid-template-columns:
+    [edge-start] var(--inset)
+    [image-start] minmax(0, 40fr)
+    [image-end] minmax(0, 5fr)
+    [text-start] minmax(0, 55fr)
+    [text-end] var(--inset)
+    [edge-end];
+  align-content: start;
+}

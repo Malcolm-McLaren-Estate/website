@@ -1,0 +1,640 @@
+{
+  "slug": "oxford-street",
+  "title": "Oxford Street",
+  "years": "1969–1971",
+  "era": "1962-1970",
+  "field": "film",
+  "fieldLabel": "Film/TV/Theatre",
+  "media": [
+    {
+      "id": "oxford-street-as-d1-p1",
+      "src": "oxford-street-as-d1-p1.jpg",
+      "alt": "Painting from the Oxford Street project",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d1-p2",
+      "src": "oxford-street-as-d1-p2.jpg",
+      "alt": "Drawing from the Oxford Street project",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d2",
+      "src": "oxford-street-as-d2.jpg",
+      "alt": "Article kept with the Oxford Street project",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d3-p1",
+      "src": "oxford-street-as-d3-p1.jpg",
+      "alt": "Article kept with the Oxford Street project",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d3-p2",
+      "src": "oxford-street-as-d3-p2.jpg",
+      "alt": "Article kept with the Oxford Street project",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d4",
+      "src": "oxford-street-as-d4.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d5",
+      "src": "oxford-street-as-d5.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d6-p1",
+      "src": "oxford-street-as-d6-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d6-p2",
+      "src": "oxford-street-as-d6-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d7-p1",
+      "src": "oxford-street-as-d7-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d7-p2",
+      "src": "oxford-street-as-d7-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d7-p3",
+      "src": "oxford-street-as-d7-p3.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d8-p1",
+      "src": "oxford-street-as-d8-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d8-p2",
+      "src": "oxford-street-as-d8-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d8-p3",
+      "src": "oxford-street-as-d8-p3.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d8-p4",
+      "src": "oxford-street-as-d8-p4.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d8-p5",
+      "src": "oxford-street-as-d8-p5.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d8-p6",
+      "src": "oxford-street-as-d8-p6.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d9",
+      "src": "oxford-street-as-d9.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d10-p1",
+      "src": "oxford-street-as-d10-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d10-p2",
+      "src": "oxford-street-as-d10-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d11-p1",
+      "src": "oxford-street-as-d11-p1.jpg",
+      "alt": "Article kept with the Oxford Street project",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d11-p2",
+      "src": "oxford-street-as-d11-p2.jpg",
+      "alt": "Article kept with the Oxford Street project",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d11-p3",
+      "src": "oxford-street-as-d11-p3.jpg",
+      "alt": "Article kept with the Oxford Street project",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d11-p4",
+      "src": "oxford-street-as-d11-p4.jpg",
+      "alt": "Article kept with the Oxford Street project",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d11-p5",
+      "src": "oxford-street-as-d11-p5.jpg",
+      "alt": "Article kept with the Oxford Street project",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d11-p6",
+      "src": "oxford-street-as-d11-p6.jpg",
+      "alt": "Article kept with the Oxford Street project",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d11-p8",
+      "src": "oxford-street-as-d11-p8.jpg",
+      "alt": "Collage of photographs for the Oxford Street film",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d12-p1-bis",
+      "src": "oxford-street-as-d12-p1-bis.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d12-p1",
+      "src": "oxford-street-as-d12-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d12-p2",
+      "src": "oxford-street-as-d12-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d12-p3-bis",
+      "src": "oxford-street-as-d12-p3-bis.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d12-p3-ter",
+      "src": "oxford-street-as-d12-p3-ter.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d12-p3",
+      "src": "oxford-street-as-d12-p3.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d12-p4",
+      "src": "oxford-street-as-d12-p4.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d13-p1",
+      "src": "oxford-street-as-d13-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d13-p2",
+      "src": "oxford-street-as-d13-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d14",
+      "src": "oxford-street-as-d14.jpg",
+      "alt": "Photograph for the Oxford Street film",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d15-p1",
+      "src": "oxford-street-as-d15-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d15-p2",
+      "src": "oxford-street-as-d15-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d15-p3",
+      "src": "oxford-street-as-d15-p3.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d15-p4",
+      "src": "oxford-street-as-d15-p4.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d15-p5",
+      "src": "oxford-street-as-d15-p5.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d15-p6",
+      "src": "oxford-street-as-d15-p6.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d15-p7",
+      "src": "oxford-street-as-d15-p7.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d15-p8",
+      "src": "oxford-street-as-d15-p8.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d16-p1",
+      "src": "oxford-street-as-d16-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d16-p2",
+      "src": "oxford-street-as-d16-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d16-p3",
+      "src": "oxford-street-as-d16-p3.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d17-p1",
+      "src": "oxford-street-as-d17-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d17-p2",
+      "src": "oxford-street-as-d17-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d17-p3",
+      "src": "oxford-street-as-d17-p3.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d17-p4",
+      "src": "oxford-street-as-d17-p4.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d17-p5",
+      "src": "oxford-street-as-d17-p5.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d17-p6",
+      "src": "oxford-street-as-d17-p6.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d18",
+      "src": "oxford-street-as-d18.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d19-p1",
+      "src": "oxford-street-as-d19-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d19-p2",
+      "src": "oxford-street-as-d19-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d19-p3",
+      "src": "oxford-street-as-d19-p3.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d19-p4",
+      "src": "oxford-street-as-d19-p4.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d19-p5",
+      "src": "oxford-street-as-d19-p5.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d19-p6",
+      "src": "oxford-street-as-d19-p6.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d19-p7",
+      "src": "oxford-street-as-d19-p7.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d19-p8",
+      "src": "oxford-street-as-d19-p8.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d19-p9",
+      "src": "oxford-street-as-d19-p9.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d20",
+      "src": "oxford-street-as-d20.jpg",
+      "alt": "Photograph for the Oxford Street film",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d21",
+      "src": "oxford-street-as-d21.jpg",
+      "alt": "Office building on Oxford Street",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d22",
+      "src": "oxford-street-as-d22.jpg",
+      "alt": "Office building on Oxford Street",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d23",
+      "src": "oxford-street-as-d23.jpg",
+      "alt": "New Society cover with “I will be good”",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d24-p1",
+      "src": "oxford-street-as-d24-p1.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d24-p2",
+      "src": "oxford-street-as-d24-p2.jpg",
+      "alt": "Malcolm’s notes and script pages for the Oxford Street film",
+      "description": "",
+      "category": "texts"
+    },
+    {
+      "id": "oxford-street-as-d25-p1",
+      "src": "oxford-street-as-d25-p1.jpg",
+      "alt": "Graphic study for the Oxford Street film",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d25-p2",
+      "src": "oxford-street-as-d25-p2.jpg",
+      "alt": "Graphic study for the Oxford Street film",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d25-p3",
+      "src": "oxford-street-as-d25-p3.jpg",
+      "alt": "Graphic study for the Oxford Street film",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d26-p1",
+      "src": "oxford-street-as-d26-p1.jpg",
+      "alt": "Evening Standard front page",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d26-p2",
+      "src": "oxford-street-as-d26-p2.jpg",
+      "alt": "Evening Standard page",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-as-d27-p1",
+      "src": "oxford-street-as-d27-p1.jpg",
+      "alt": "Traffic on Oxford Street",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d27-p2",
+      "src": "oxford-street-as-d27-p2.jpg",
+      "alt": "Photograph for the Oxford Street film",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-as-d28",
+      "src": "oxford-street-as-d28.jpg",
+      "alt": "Traffic on Oxford Street",
+      "description": "",
+      "category": "images"
+    },
+    {
+      "id": "oxford-street-gc-p1",
+      "src": "oxford-street-gc-p1.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p2",
+      "src": "oxford-street-gc-p2.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p3",
+      "src": "oxford-street-gc-p3.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p4",
+      "src": "oxford-street-gc-p4.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p5",
+      "src": "oxford-street-gc-p5.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p6",
+      "src": "oxford-street-gc-p6.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p7",
+      "src": "oxford-street-gc-p7.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p8",
+      "src": "oxford-street-gc-p8.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p9",
+      "src": "oxford-street-gc-p9.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p10",
+      "src": "oxford-street-gc-p10.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "oxford-street-gc-p11",
+      "src": "oxford-street-gc-p11.jpg",
+      "alt": "Picture negative report for the Oxford Street film, Goldsmiths College, 1970",
+      "description": "",
+      "category": "documents"
+    }
+  ]
+}

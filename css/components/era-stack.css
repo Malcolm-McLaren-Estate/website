@@ -1,0 +1,41 @@
+.era-stack {
+  position: sticky;
+  top: calc(var(--size-header) * 2 + var(--space-page-top));
+  display: grid;
+  align-self: start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.era-stack__item {
+  grid-area: 1 / 1;
+}
+
+.era-stack__item[hidden] {
+  display: none;
+}
+
+.era-stack__image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.era__media:has(.era-viewer) .era-stack,
+.era__media:has(.stack-pager) .era-stack {
+  padding-top: calc(20px + 12px);
+}
+
+.era-stack .era-viewer__image {
+  max-height: calc(100svh - var(--size-header) * 3 - var(--space-page-top) - 32px - 96px);
+  object-fit: contain;
+}
+
+@media (width >= 768px) {
+  .era--project .era-stack__image {
+    width: auto;
+    max-width: 100%;
+    max-height: calc(100svh - var(--size-header) * 2 - var(--space-page-top) - 32px - 36px);
+  }
+}

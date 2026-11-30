@@ -1,0 +1,32 @@
+{
+  "slug": "go-wild-in-the-country",
+  "title": "Go Wild in the Country",
+  "years": "1981–1982",
+  "era": "1980-1984",
+  "field": "art",
+  "fieldLabel": "Art",
+  "media": [
+    {
+      "id": "go-wild-in-the-country-installation",
+      "src": "go-wild-in-the-country-installation.jpg",
+      "alt": "Go Wild in the Country installed at the Biennale of Sydney",
+      "description": "",
+      "category": "images",
+      "credit": "Image courtesy of the Biennale of Sydney"
+    },
+    {
+      "id": "go-wild-in-the-country-catalogue-1",
+      "src": "go-wild-in-the-country-catalogue-1.jpg",
+      "alt": "Catalogue page, 1986: Post Modern Paradise",
+      "description": "",
+      "category": "documents"
+    },
+    {
+      "id": "go-wild-in-the-country-catalogue-2",
+      "src": "go-wild-in-the-country-catalogue-2.jpg",
+      "alt": "Catalogue page with Go Wild in the Country",
+      "description": "",
+      "category": "documents"
+    }
+  ]
+}

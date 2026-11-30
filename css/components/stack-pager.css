@@ -1,0 +1,39 @@
+.stack-pager {
+  position: sticky;
+  top: calc(var(--size-header) * 2 + var(--space-page-top));
+  z-index: 1;
+  display: flex;
+  align-self: start;
+  justify-content: end;
+  align-items: center;
+  gap: 12px;
+  height: 20px;
+}
+
+.stack-pager__number {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  overflow: hidden;
+  font-size: 0;
+  color: transparent;
+  background: none;
+  border: 1px solid var(--color-text);
+  cursor: pointer;
+}
+
+.stack-pager__number[aria-current] {
+  background-color: var(--color-text);
+}
+
+.stack-pager__number:not([aria-current]):focus-visible {
+  background-color: var(--color-highlight);
+  outline: none;
+}
+
+@media (hover: hover) {
+  .stack-pager__number:not([aria-current]):hover {
+    background-color: var(--color-highlight);
+  }
+}

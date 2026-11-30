@@ -1,0 +1,18 @@
+.press {
+  grid-template-rows: auto 1fr;
+  min-height: calc(100svh - var(--size-header));
+  padding-top: var(--space-page-top);
+}
+
+.press__quotes {
+  display: flex;
+  flex-direction: column;
+  grid-row: 1;
+  grid-column: text;
+  gap: 63px;
+}
+
+.press__nav {
+  grid-row: 1;
+  grid-column: edge-start / image-end;
+}

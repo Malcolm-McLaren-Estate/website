@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136.77 138.7">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        font-family: SourceSerif4Roman-Medium, 'Source Serif 4';
+        font-size: 139.8px;
+        font-variation-settings: 'wght' 500, 'opsz' 20;
+        font-weight: 500;
+      }
+    </style>
+  </defs>
+  <circle cx="68.39" cy="70.31" r="68.39"/>
+  <text class="cls-1" transform="translate(47.28 116.74)"><tspan x="0" y="0">i</tspan></text>
+</svg>

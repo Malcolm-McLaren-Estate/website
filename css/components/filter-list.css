@@ -1,0 +1,106 @@
+.filter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.filter-list__link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.filter-list__word {
+  font-size: var(--font-size-nav);
+  line-height: 30px;
+  text-transform: uppercase;
+}
+
+.filter-list__count {
+  font-size: var(--font-size-number);
+  line-height: 30px;
+  text-align: right;
+}
+
+.filter-list__info,
+.filter-list__years {
+  margin: 0;
+  font-size: var(--font-size-text);
+  line-height: var(--line-height-text);
+}
+
+.filter-list__years {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.filter-list--images .filter-list__link {
+  grid-template-columns: 72px minmax(0, 1fr);
+}
+
+.filter-list--icons .filter-list__link,
+.filter-list--eras .filter-list__link {
+  grid-template-columns: 108px minmax(0, 1fr) 55%;
+}
+
+.filter-list__picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.filter-list__picture--empty {
+  background-color: var(--color-placeholder);
+}
+
+.filter-list__title {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-nav);
+  font-weight: var(--font-weight-regular);
+  line-height: 30px;
+}
+
+.works.screen .filter-list {
+  --size: min(108px, calc((var(--window) - 4 * 12px) / 5));
+}
+
+.gallery.screen .filter-list {
+  --size: calc((var(--window) - 7 * 12px) / 8);
+}
+
+.works.screen .filter-list__link {
+  grid-template-columns: var(--size) minmax(0, 1fr) 55%;
+}
+
+.gallery.screen .filter-list__link {
+  grid-template-columns: var(--size) minmax(0, 1fr) auto;
+}
+
+.filter-list__text {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.filter-list__icon {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background-color: var(--color-placeholder);
+}
+
+.filter-list__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}

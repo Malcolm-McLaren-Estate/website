@@ -1,0 +1,17 @@
+.works-page {
+  --project-columns: var(--project-columns-preview);
+
+  row-gap: 12px;
+  min-height: calc(100svh - var(--size-header) * 2 + 120px);
+  padding-block: var(--space-page-top) 120px;
+}
+
+.works-page__nav {
+  grid-row: 1;
+  grid-column: full-start / content-start;
+}
+
+.works-page .project-list {
+  grid-row: 1;
+  align-self: start;
+}

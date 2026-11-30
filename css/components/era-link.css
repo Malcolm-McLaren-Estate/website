@@ -1,0 +1,23 @@
+.era-link {
+  display: inline;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  font-weight: var(--font-weight-bold);
+  text-align: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.era-link:focus-visible,
+.era-link[aria-expanded="true"] {
+  color: var(--color-accent);
+  outline: none;
+}
+
+@media (hover: hover) {
+  .era-link:hover {
+    color: var(--color-accent);
+  }
+}

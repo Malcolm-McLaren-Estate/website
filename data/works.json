@@ -1,0 +1,338 @@
+{
+  "fields": [
+    {
+      "slug": "art",
+      "label": "Art"
+    },
+    {
+      "slug": "fashion",
+      "label": "Fashion"
+    },
+    {
+      "slug": "film",
+      "label": "Film/TV/Theatre"
+    },
+    {
+      "slug": "music",
+      "label": "Music"
+    },
+    {
+      "slug": "writing",
+      "label": "Writing"
+    },
+    {
+      "slug": "other",
+      "label": "Other"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "punishment-paintings",
+      "title": "Punishment Paintings",
+      "type": "paintings",
+      "years": "1968–71",
+      "fields": [
+        "art"
+      ],
+      "image": "punishment-paintings.jpg",
+      "hasPage": true
+    },
+    {
+      "slug": "oxford-street",
+      "title": "Oxford Street",
+      "type": "film",
+      "years": "1969–71",
+      "fields": [
+        "film"
+      ],
+      "image": "oxford-street.jpg",
+      "hasPage": true
+    },
+    {
+      "slug": "let-it-rock",
+      "title": "Let It Rock",
+      "type": "shop",
+      "years": "1971",
+      "fields": [
+        "fashion"
+      ],
+      "image": "let-it-rock.jpg"
+    },
+    {
+      "slug": "too-fast-to-live-too-young-to-die",
+      "title": "Too Fast to Live Too Young to Die",
+      "type": "shop",
+      "years": "1972",
+      "fields": [
+        "fashion"
+      ],
+      "image": "too-fast-to-live-too-young-to-die.jpg"
+    },
+    {
+      "slug": "sex",
+      "title": "SEX",
+      "type": "shop",
+      "years": "1974",
+      "fields": [
+        "fashion",
+        "art"
+      ],
+      "image": "sex.jpg",
+      "hasPage": true
+    },
+    {
+      "slug": "seditionaries",
+      "title": "Seditionaries",
+      "type": "shop",
+      "years": "1976",
+      "fields": [
+        "fashion"
+      ],
+      "image": "seditionaries.jpg"
+    },
+    {
+      "slug": "the-great-rock-n-roll-swindle",
+      "title": "The Great Rock ’n’ Roll Swindle",
+      "type": "film",
+      "years": "1978–80",
+      "fields": [
+        "film",
+        "music"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "worlds-end",
+      "title": "Worlds End",
+      "type": "shop",
+      "years": "1980",
+      "fields": [
+        "fashion"
+      ],
+      "image": "worlds-end.jpg"
+    },
+    {
+      "slug": "go-wild-in-the-country",
+      "title": "Go Wild in the Country",
+      "type": "artwork",
+      "years": "1981–82",
+      "fields": [
+        "art",
+        "music"
+      ],
+      "image": "go-wild-in-the-country.jpg",
+      "hasPage": true
+    },
+    {
+      "slug": "pirate",
+      "title": "Pirate",
+      "type": "collection",
+      "years": "1981",
+      "fields": [
+        "fashion"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "savage",
+      "title": "Savage",
+      "type": "collection",
+      "years": "1982",
+      "fields": [
+        "fashion"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "nostalgia-of-mud",
+      "title": "Nostalgia of Mud",
+      "type": "shop and collection",
+      "years": "1982",
+      "fields": [
+        "fashion"
+      ],
+      "image": "nostalgia-of-mud.jpg",
+      "hasPage": true
+    },
+    {
+      "slug": "punkature",
+      "title": "Punkature",
+      "type": "collection",
+      "years": "1983",
+      "fields": [
+        "fashion"
+      ],
+      "image": "punkature.jpg"
+    },
+    {
+      "slug": "witches",
+      "title": "Witches",
+      "type": "collection",
+      "years": "1983",
+      "fields": [
+        "fashion",
+        "art"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "worlds-end-s-s-1984",
+      "title": "Worlds End S/S 1984",
+      "type": "collection",
+      "years": "1983",
+      "fields": [
+        "fashion"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "duck-rock",
+      "title": "Duck Rock",
+      "type": "album",
+      "years": "1983",
+      "fields": [
+        "music"
+      ],
+      "image": "duck-rock.jpg"
+    },
+    {
+      "slug": "fans",
+      "title": "Fans",
+      "type": "album",
+      "years": "1984",
+      "fields": [
+        "music"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "waltz-darling",
+      "title": "Waltz Darling",
+      "type": "album",
+      "years": "1989",
+      "fields": [
+        "music"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "the-ghosts-of-oxford-street",
+      "title": "The Ghosts of Oxford Street",
+      "type": "film",
+      "years": "1990",
+      "fields": [
+        "film"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "paris",
+      "title": "Paris",
+      "type": "album",
+      "years": "1993",
+      "fields": [
+        "music"
+      ],
+      "image": "paris.png"
+    },
+    {
+      "slug": "mayor-of-london-campaign",
+      "title": "Mayor of London campaign",
+      "type": "",
+      "years": "1999–2000",
+      "fields": [
+        "writing"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "casino-of-authenticity-and-karaoke",
+      "title": "Casino of Authenticity & Karaoke",
+      "type": "installation",
+      "years": "1999–2000",
+      "fields": [
+        "art"
+      ],
+      "image": "casino-of-authenticity-and-karaoke.jpg",
+      "hasPage": true
+    },
+    {
+      "slug": "fast-food-nation",
+      "title": "Fast Food Nation",
+      "type": "film",
+      "years": "2001–06",
+      "fields": [
+        "film"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "chip-music",
+      "title": "Chip music",
+      "type": "music",
+      "years": "2003–06",
+      "fields": [
+        "music"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "musical-map-of-london-los-angeles",
+      "title": "Musical Map of London / Los Angeles",
+      "type": "radio",
+      "years": "2007–08",
+      "fields": [
+        "writing",
+        "music"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "shallow-1-21",
+      "title": "Shallow 1–21",
+      "type": "art films",
+      "years": "2008",
+      "fields": [
+        "art",
+        "film"
+      ],
+      "image": "",
+      "restricted": true,
+      "restrictedNote": "private (brief): title only, no public page or media"
+    },
+    {
+      "slug": "musical-paintings",
+      "title": "Musical Paintings",
+      "type": "book",
+      "years": "2009",
+      "fields": [
+        "art"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "the-ruins",
+      "title": "The Ruins",
+      "type": "performance and radio",
+      "years": "2009",
+      "fields": [
+        "art",
+        "writing"
+      ],
+      "image": ""
+    },
+    {
+      "slug": "paris-capital-of-the-xxist-century",
+      "title": "Paris, Capital of the XXIst Century",
+      "type": "art film",
+      "years": "2009–10",
+      "fields": [
+        "art",
+        "film"
+      ],
+      "image": "paris-capital-of-the-xxist-century.jpg",
+      "hasPage": true
+    }
+  ],
+  "fieldsNote": "fields of projects 16–27 are a first guess – check"
+}

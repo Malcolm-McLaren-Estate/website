@@ -1,0 +1,32 @@
+:root {
+  --color-text: #000;
+  --color-background: #fff;
+  --color-accent: #f91696;
+  --color-highlight: #ffec2d;
+  --font-family-serif: "Source Serif 4", "Times New Roman", times, serif;
+  --font-family-joe: "Joe College Sans", var(--font-family-serif);
+  --font-family-courier: "Courier Lab", "Courier New", courier, monospace;
+  --font-family-base: var(--font-family-serif);
+  --font-family-display: var(--font-family-joe);
+  --font-size-small: 14px;
+  --font-size-text: 18px;
+  --font-size-nav: 24px;
+  --font-size-number: 30px;
+  --font-size-large: 30px;
+  --font-size-title: 24px;
+  --font-size-menu: 36px;
+  --line-height-small: 18px;
+  --line-height-text: 24px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --color-placeholder: #d9d9d9;
+  --gutter: 12px;
+  --inset: 20%;
+  --space-page-top: 5svh;
+  --project-columns-preview: 0 115px minmax(0, 60fr) minmax(0, 971fr) 0;
+  --project-columns: minmax(0, 34fr) minmax(0, 217fr) minmax(0, 265fr) minmax(0, 971fr) minmax(0, 25fr);
+  --size-header: calc(var(--font-size-text) * 1.15 + 2 * var(--gutter) + 1px);
+  --size-control: 30px;
+}

@@ -1,0 +1,40 @@
+.quote {
+  scroll-margin-top: calc(var(--size-header) * 2 + var(--space-page-top));
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  margin: 0;
+  font-size: var(--font-size-text);
+  line-height: var(--line-height-text);
+  letter-spacing: 0.02em;
+}
+
+.quote[hidden] {
+  display: none;
+}
+
+.quote__text,
+.quote__text p {
+  margin: 0;
+}
+
+.quote__source {
+  margin: 0;
+  font-size: var(--font-size-text);
+  font-weight: var(--font-weight-bold);
+}
+
+.quote__link {
+  font-weight: var(--font-weight-bold);
+}
+
+.quote__link:focus-visible {
+  color: var(--color-accent);
+  outline: none;
+}
+
+@media (hover: hover) {
+  .quote__link:hover {
+    color: var(--color-accent);
+  }
+}

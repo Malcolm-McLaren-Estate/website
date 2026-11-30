@@ -1,0 +1,12 @@
+.hover-pink:focus-visible {
+  color: var(--color-accent);
+  outline: none;
+  -webkit-text-stroke: 0;
+}
+
+@media (hover: hover) {
+  .hover-pink:hover {
+    color: var(--color-accent);
+    -webkit-text-stroke: 0;
+  }
+}

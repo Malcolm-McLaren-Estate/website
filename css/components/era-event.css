@@ -1,0 +1,22 @@
+.era-event__date {
+  margin: 0;
+  padding-bottom: 6px;
+  font-size: var(--font-size-text);
+  font-weight: var(--font-weight-bold);
+}
+
+.era-event__text {
+  margin: 0;
+  scroll-margin-top: calc(var(--size-header) * 2 + var(--space-page-top));
+}
+
+.era-event__image {
+  display: none;
+}
+
+.era-event__images {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-block: 12px;
+}
