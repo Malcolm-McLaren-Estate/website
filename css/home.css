@@ -1303,6 +1303,20 @@ font-size: var(--font-size-nav);
   max-height: calc(100cqh - 24px);
 }
 
+.gallery__category-link.hover-area .gallery__category-image {
+  outline: none;
+}
+
+.gallery__category-link:focus-visible .gallery__category-strip {
+  filter: drop-shadow(1px 0 0 var(--color-background)) drop-shadow(-1px 0 0 var(--color-background)) drop-shadow(0 1px 0 var(--color-background)) drop-shadow(0 -1px 0 var(--color-background));
+}
+
+@media (hover: hover) {
+  .gallery__category-link:hover .gallery__category-strip {
+    filter: drop-shadow(1px 0 0 var(--color-background)) drop-shadow(-1px 0 0 var(--color-background)) drop-shadow(0 1px 0 var(--color-background)) drop-shadow(0 -1px 0 var(--color-background));
+  }
+}
+
 .gallery__category-image:nth-child(1) {
   z-index: 3;
   transform: translate(-12px, -12px);

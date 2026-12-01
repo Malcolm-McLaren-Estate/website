@@ -2,7 +2,6 @@
   min-height: calc(100svh - var(--size-header));
 }
 
-:root:has(main.text-page--yellow),
 :root:has(main.text-page--yellow) body {
   background-color: var(--color-highlight);
 }

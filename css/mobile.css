@@ -808,6 +808,10 @@
     outline: 1px solid var(--color-background);
   }
 
+  .gallery__category-link:active .gallery__category-strip {
+    filter: drop-shadow(1px 0 0 var(--color-background)) drop-shadow(-1px 0 0 var(--color-background)) drop-shadow(0 1px 0 var(--color-background)) drop-shadow(0 -1px 0 var(--color-background));
+  }
+
   .photo-link::before {
     background-color: var(--color-text);
     transition: none;
@@ -1052,5 +1056,9 @@
 @media (width <= 767px) {
   @view-transition {
     navigation: none;
+  }
+
+  :root:has(main.text-page--yellow) {
+    background-color: var(--color-highlight);
   }
 }
