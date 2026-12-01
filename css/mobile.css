@@ -237,6 +237,10 @@
     gap: 36px;
   }
 
+  .text-page--large .text-page__section {
+    gap: 24px;
+  }
+
   .text-page__text a {
     overflow-wrap: anywhere;
   }
@@ -1061,9 +1065,5 @@
 @media (width <= 767px) {
   @view-transition {
     navigation: none;
-  }
-
-  :root:has(main.text-page--yellow) {
-    background-color: var(--color-highlight);
   }
 }

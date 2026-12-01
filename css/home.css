@@ -61,11 +61,13 @@ html {
 
 .site-header__sections,
 .site-header__search {
+  visibility: hidden;
   grid-row: 1;
   font-family: var(--font-family-base);
   font-size: var(--font-size-text);
   font-weight: var(--font-weight-regular);
   line-height: 1.15;
+  transform: translateY(var(--size-header));
 }
 
 .site-header__sections {
@@ -90,12 +92,6 @@ html {
   background: none;
   border: 0;
   cursor: pointer;
-}
-
-.site-header__sections,
-.site-header__search {
-  visibility: hidden;
-  transform: translateY(var(--size-header));
 }
 
 .site-header--compact .site-header__sections,
@@ -1199,6 +1195,8 @@ html:has(.search:not([hidden])) {
 }
 
 .filter-list__years {
+  font-size: var(--font-size-nav);
+  line-height: 30px;
   text-align: right;
   white-space: nowrap;
 }
@@ -1206,11 +1204,6 @@ html:has(.search:not([hidden])) {
 .filter-list--icons  {
   font-size: var(--font-size-nav);
   line-height: 46px;
-}
-
-.filter-list__years{
-line-height: 30px;
-font-size: var(--font-size-nav);
 }
 
 .filter-list--icons .filter-list__link,

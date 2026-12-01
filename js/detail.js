@@ -127,7 +127,8 @@ if (main && (work || era)) {
       video.hidden = !isVideo;
       frame.hidden = !isVimeo;
       if (isVimeo) {
-        const query = new URLSearchParams({ title: 0, byline: 0, portrait: 0 });
+        const color = getComputedStyle(document.documentElement).getPropertyValue('--color-highlight').trim().replace('#', '');
+        const query = new URLSearchParams({ title: 0, byline: 0, portrait: 0, color });
         if (item.vimeoHash) query.set('h', item.vimeoHash);
         frame.src = `https://player.vimeo.com/video/${item.vimeo}?${query}`;
         frame.referrerPolicy = 'strict-origin-when-cross-origin';

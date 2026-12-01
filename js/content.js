@@ -2,7 +2,7 @@ const endpoint = 'https://rlii86l6.apicdn.sanity.io/v2025-08-15/data/query/produ
 
 const readFlag = () => {
   const value = new URLSearchParams(location.search).get('cms');
-  let chosen = value;
+  let chosen;
   try {
     if (value) sessionStorage.setItem('cms', value);
     chosen = value || sessionStorage.getItem('cms');
