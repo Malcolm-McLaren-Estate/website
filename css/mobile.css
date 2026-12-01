@@ -429,6 +429,11 @@
     max-height: none;
   }
 
+  .detail__frame {
+    flex: none;
+    margin-block: auto;
+  }
+
   .detail__arrow {
     display: flex;
     grid-row: 4;
@@ -437,7 +442,7 @@
     padding: 0;
   }
 
-  .detail__arrow img {
+  .detail__arrow-icon {
     width: auto;
     height: 31px;
   }

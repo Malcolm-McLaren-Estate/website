@@ -134,6 +134,7 @@ if (main && (work || era)) {
         frame.title = item.alt;
         const [w, h] = (item.ratio || '16 / 9').split('/').map(Number);
         frame.classList.toggle('detail__frame--portrait', h > w);
+        frame.style.setProperty('--ratio', `${w} / ${h}`);
       } else if (frame.src) {
         frame.removeAttribute('src');
       }
@@ -147,6 +148,9 @@ if (main && (work || era)) {
         image.alt = item.alt;
       }
       image.classList.toggle('detail__image--record', Boolean(item.apple));
+      image.getAnimations().forEach((animation) => {
+        animation.currentTime = 0;
+      });
       if (isAudio && item.apple) {
         image.removeAttribute('src');
         image.alt = item.alt;

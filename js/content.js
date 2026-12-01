@@ -27,7 +27,7 @@ export const mediaUrl = (root, folder, file) => (/^https?:/.test(file) ? file : 
 
 const ITEM = `{
   _id, _createdAt, "alt": coalesce(image.alt, alt, description), description, credit, types, year, vimeo, appleMusic, spotify, source,
-  "image": image.asset->url
+  "image": image.asset->url, "ratio": image.asset->metadata.dimensions.aspectRatio
 }`;
 
 const itemId = (id) => id.replace(/^item-/, '');
@@ -48,6 +48,7 @@ const toMedia = (doc) => {
     if (vimeo[2]) media.vimeoHash = vimeo[2];
     media.poster = picture;
     media.src = picture;
+    if (doc.ratio) media.ratio = `${doc.ratio} / 1`;
   } else if ((doc.types || []).includes('audio')) {
     media.type = 'audio';
     const apple = doc.appleMusic?.match(/(\d+)(?:\?.*)?$/);
